@@ -1,0 +1,23 @@
+fastapi==0.112.0
+uvicorn[standard]==0.30.1
+pillow==10.4.0
+python-multipart==0.0.9
+pydantic==2.8.2
+pydantic-settings==2.4.0
+slowapi==0.1.9
+aiofiles==24.1.0
+numpy<2.0.0  # Required: torch/basicsr/realesrgan need NumPy 1.x
+# Torch CPU build (match basicsr/realesrgan). Compatible with Python 3.11+ on Windows.
+# Using compatible versions for basicsr/realesrgan
+torch==2.1.0+cpu
+torchvision==0.16.0+cpu
+--extra-index-url https://download.pytorch.org/whl/cpu
+basicsr==1.4.2
+realesrgan==0.3.0
+# Development dependencies (optional)
+# pytest==8.3.3
+# pytest-asyncio==0.23.7
+# httpx==0.27.2
+# black==24.8.0
+# ruff==0.6.4
+# mypy==1.11.1
